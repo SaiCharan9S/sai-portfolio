@@ -109,5 +109,36 @@
       "Improved API response time by ~20% through query optimization.",
       "Supported deployment on EC2 & S3, using Bitbucket and Postman for workflow testing."
     ]
+  },
+  {
+    "id": "third-party-package-engineering",
+    "name": "Third-Party Python & Go Package Engineering",
+    "tagline": "Package Upgrade Engineer · LTIMindtree client assignment — Google Project · POD3 / Trifecta (Python & Go Engineering)",
+    "period": "September 2026 – December 2026",
+    "pageIcon": "📦",
+    "stack": [
+      "Python",
+      "Go",
+      "Git",
+      "Copybara",
+      "Bazel BUILD",
+      "CI/CD",
+      "Testing",
+      "Monorepo Workflows"
+    ],
+    "links": {},
+    "featured": false,
+    "bentoSize": "wide",
+    "coverGradient": "from-blue-500 to-indigo-600",
+    "highlights": [
+      "Worked on upgrading and maintaining third-party Python and Go packages.",
+      "Handled package migrations, dependency resolution, and version standardization.",
+      "Worked with Copybara configurations and upstream repository synchronization.",
+      "Adapted migration configurations to upstream repository structure changes.",
+      "Worked on presubmit testing and build validation.",
+      "Maintained BUILD files and removed obsolete dependencies.",
+      "Supported repository verification and code integration workflows.",
+      "Tracked package upgrade tasks and collaborated with reviewers."
+    ]
   }
 ]

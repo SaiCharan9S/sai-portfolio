@@ -58,6 +58,7 @@ const BENTO_LAYOUT: BentoLayoutItem[] = [
   { type: "project", id: "tongue-analysis" },
   { type: "project", id: "baa-elearn" },
   { type: "project", id: "nadiswara" },
+  { type: "project", id: "third-party-package-engineering" },
 ];
 
 function isProjectInProgress(period: string) {

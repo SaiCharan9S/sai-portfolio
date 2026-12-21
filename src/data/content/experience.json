@@ -1,5 +1,15 @@
 [
   {
+    "id": "pracyva-consulting",
+    "company": "Pracyva Consulting Services Pvt. Ltd.",
+    "role": "Python Engineer",
+    "period": "Sep 2026 – Dec 2026",
+    "location": "Bengaluru",
+    "stack": ["Python", "Go", "Git", "Copybara", "Bazel", "Presubmit Testing"],
+    "highlights": [],
+    "description": "Client assignment: LTIMindtree – Google Project. Project role: Package Upgrade Engineer. Team: POD3 / Trifecta (Python & Go Engineering)."
+  },
+  {
     "id": "basava-pracheena",
     "company": "Basava Pracheena Vaidya Anveshana Pvt Ltd",
     "role": "Backend Developer",

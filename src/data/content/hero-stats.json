@@ -2,29 +2,31 @@
   {
     "id": "experience",
     "label": "Years Experience",
-    "value": 3.4,
+    "value": 3.8,
     "suffix": "+",
-    "animate": true
+    "animate": true,
+    "display": "3.8+"
   },
   {
     "id": "apis",
     "label": "REST APIs Built",
     "value": 150,
     "suffix": "+",
-    "animate": true
+    "animate": true,
+    "display": "150+"
   },
   {
     "id": "projects",
     "label": "Production Projects",
-    "value": 0,
-    "suffix": "",
+    "value": 4,
+    "suffix": "+",
     "animate": false,
-    "display": "Multiple"
+    "display": "4+"
   },
   {
     "id": "specialization",
     "label": "Backend Specialist",
-    "value": 0,
+    "value": 1,
     "suffix": "",
     "animate": false,
     "display": "Python"
